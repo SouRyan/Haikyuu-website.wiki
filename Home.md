@@ -14,5 +14,5 @@ Este site foi criado para reunir fãs de Haikyuu!! em um espaço interativo e in
 **CSS3**: Estilização e design responsivo
 **JavaScript**: Funcionalidades interativas
 **Google Fonts**: Tipografia estilizada
-🔗## Acesse o Site
-📌###  [Haikyuu website](https://haikyuu-website-view.vercel.app) 
+## 🔗 Acesse o Site
+### 📌 [Haikyuu website](https://haikyuu-website-view.vercel.app) 
